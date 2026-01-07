@@ -1,0 +1,15 @@
+.venv/
+venv/
+Pipfile.lock
+.env
+vectorstore/
+__pycache__/
+#.pyc
+#.pyo
+#.pyd
+.streamlit/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+data/
